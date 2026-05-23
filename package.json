@@ -1,0 +1,12 @@
+{
+  "name": "netease-cli-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@music163/ncm-cli": "^1.7.0",
+    "express": "^4.21.0"
+  }
+}
